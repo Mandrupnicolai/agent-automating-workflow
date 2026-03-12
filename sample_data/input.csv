@@ -1,0 +1,6 @@
+id,name,email,age,signup_date
+1, Alice Example,alice@example.com,29,2024-01-10
+2,Bob Example,bob.example.com,34,2024/02/12
+3,  ,carol@example.com,200,13-02-2024
+4,David Example,david@example.com,not_a_number,2024-03-05
+4,David Example,david@example.com,40,2024-03-05

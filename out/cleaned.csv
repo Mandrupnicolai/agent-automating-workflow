@@ -1,0 +1,6 @@
+id,name,email,age,signup_date
+10,Jane Doe,jane@example.com,31,2024-11-02
+11,John Smith,john.smith@example.com,45,2024-11-15
+12,,bad-email,-5,2024-12-01
+13,Ann Lee,ann.lee@example.com,38,2024-12-03
+13,Ann Lee,ann.lee@example.com,38,2024-12-03

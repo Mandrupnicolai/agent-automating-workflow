@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Agent Workflow Uploader</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="hero">
+        <p class="eyebrow">Agent Automating Workflow</p>
+        <h1>Drop files to clean and QA</h1>
+        <p class="subhead">Drag your data into the center panel to stage it for processing.</p>
+      </header>
+
+      <section class="drop-zone" id="dropZone" role="button" tabindex="0" aria-label="Upload files">
+        <input id="fileInput" class="file-input" type="file" multiple />
+        <div class="drop-inner">
+          <div class="badge">Drag &amp; Drop</div>
+          <p class="primary">Add files here</p>
+          <p class="secondary">Or click to browse</p>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-head">
+          <h2>Staged Files</h2>
+          <button class="ghost" id="clearBtn" type="button">Clear</button>
+        </div>
+        <ul class="file-list" id="fileList"></ul>
+      </section>
+    </main>
+
+    <div class="overlay" id="loadingOverlay" aria-live="polite" aria-hidden="true">
+      <div class="overlay-card">
+        <div class="spinner" aria-hidden="true"></div>
+        <p class="overlay-title">Processing your file</p>
+        <p class="overlay-sub">Running cleanup and QA checks...</p>
+      </div>
+    </div>
+
+    <div class="overlay" id="resultOverlay" aria-hidden="true">
+      <div class="overlay-card">
+        <p class="overlay-title">Result ready</p>
+        <p class="overlay-sub" id="resultSummary">Your QA report is ready.</p>
+        <div class="result-body" id="resultBody"></div>
+        <div class="overlay-actions">
+          <a class="ghost" id="downloadCleaned" href="#" target="_blank" rel="noreferrer">Cleaned CSV</a>
+          <a class="ghost" id="downloadReport" href="#" target="_blank" rel="noreferrer">QA Report</a>
+          <button class="ghost" id="closeResultBtn" type="button">Close</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
