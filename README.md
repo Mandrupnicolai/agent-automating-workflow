@@ -43,7 +43,3 @@ PowerShell -File C:\Users\nicol\OneDrive\Dokumenter\Playground\agent-automating-
 - Cleaned output: `C:\Users\nicol\OneDrive\Dokumenter\Playground\agent-automating-workflow\out\cleaned.csv`
 - QA report (JSON): `C:\Users\nicol\OneDrive\Dokumenter\Playground\agent-automating-workflow\out\qa-report.json`
 - QA report (Markdown): `C:\Users\nicol\OneDrive\Dokumenter\Playground\agent-automating-workflow\out\qa-report.md`
-
-## Next steps
-
-If you share your real data layout (columns, required fields, ranges), we can tune `config.json` to match it.
