@@ -1,25 +1,26 @@
 # Agent Automating Workflow
 
-This is a small, local “agent” that performs **data cleanup** and **QA checks** on a CSV file, then outputs:
+A lightweight local agent that performs **data cleanup** and **QA checks** on a CSV file, then outputs a cleaned CSV and a QA report (`.json` and `.md`).
 
-- A cleaned CSV
-- A QA report (`.json` and `.md`)
-
-It is intentionally lightweight and uses only Python standard library so it runs anywhere without extra dependencies.
+Uses only the Python standard library — no extra dependencies required.
 
 ## Quick start
 
-1. Edit the config in `C:\Users\nicol\OneDrive\Dokumenter\Playground\agent-automating-workflow\config.json`
-2. Run the agent:
-
-```powershell
-python C:\Users\nicol\OneDrive\Dokumenter\Playground\agent-automating-workflow\agent.py
+1. Clone the repository and navigate into it:
+```bash
+   git clone https://github.com/Mandrupnicolai/agent-automating-workflow.git
+   cd agent-automating-workflow
 ```
 
-Or use the helper script:
+2. Edit `config.json` to point to your input file and configure your checks.
 
+3. Run the agent:
+```bash
+   python agent.py
+```
+   Or use the helper script (Windows):
 ```powershell
-PowerShell -File C:\Users\nicol\OneDrive\Dokumenter\Playground\agent-automating-workflow\run.ps1
+   PowerShell -File run.ps1
 ```
 
 ## What the agent does
@@ -37,9 +38,13 @@ PowerShell -File C:\Users\nicol\OneDrive\Dokumenter\Playground\agent-automating-
 - Range violations for numeric fields
 - Regex violations for string fields
 
-## Inputs / Outputs (default)
+## Inputs / Outputs
 
-- Input: `C:\Users\nicol\OneDrive\Dokumenter\Playground\agent-automating-workflow\sample_data\input.csv`
-- Cleaned output: `C:\Users\nicol\OneDrive\Dokumenter\Playground\agent-automating-workflow\out\cleaned.csv`
-- QA report (JSON): `C:\Users\nicol\OneDrive\Dokumenter\Playground\agent-automating-workflow\out\qa-report.json`
-- QA report (Markdown): `C:\Users\nicol\OneDrive\Dokumenter\Playground\agent-automating-workflow\out\qa-report.md`
+All paths are configured in `config.json`. The defaults are:
+
+| | Path |
+|---|---|
+| Input | `sample_data/input.csv` |
+| Cleaned output | `out/cleaned.csv` |
+| QA report (JSON) | `out/qa-report.json` |
+| QA report (Markdown) | `out/qa-report.md` |
